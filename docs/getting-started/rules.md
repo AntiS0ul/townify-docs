@@ -21,8 +21,9 @@ These rules apply to **every part of the Townify community** — in-game chat, p
 ## Gameplay
 
 - Do not use hacked clients, x-ray, cheat mods, unapproved scripts, cracked clients, or any other tool that gives you an unfair advantage.
-- **Alternate accounts are not allowed.** Each player may only use one Minecraft account on the server.
-- Do not use VPNs, proxies, alternate connections, or other methods to bypass punishments, limits, detection systems, or server restrictions.
+- **Account limits:** Each player may use one Java account and one Bedrock account. Both may be online simultaneously, but no additional accounts are allowed on either platform.
+- **Account progress is separate.** Inventories, ranks, currency, and other progress will not transfer or sync between Java and Bedrock accounts.
+- Do not use VPNs, proxies, alternate connections, or other methods to bypass punishments, account limits, detection systems, or server restrictions.
 - Do not exploit bugs, glitches, economy mistakes, broken features, or unintended mechanics. **Report them to staff.**
 - Do not teach, share, sell, or spread exploits to other players.
 - **Real-money trading is not allowed.** Do not buy, sell, or trade in-game items, currency, services, towns, claims, or accounts for real-world money or value.
@@ -32,6 +33,7 @@ These rules apply to **every part of the Townify community** — in-game chat, p
 - Do not exploit shop, auction, bank, currency, or other economy systems in unintended ways. Normal player-driven pricing, buying, selling, and market competition are allowed.
 - Do not teleport kill, trap kill, bait players into PvP, mislead players into danger, or abuse teleport requests.
 - Do not use inappropriate, inflammatory, misleading, or rule-breaking names for items, nicknames, towns, nations, claims, shops, warps, or other public labels.
+
 
 ## Automation & Macros
 
