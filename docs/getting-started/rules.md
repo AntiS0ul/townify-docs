@@ -14,6 +14,8 @@ These rules apply to **every part of the Townify community** — in-game chat, p
 - Sexual content, graphic gore, drug-related content, extremist imagery, abuse, and exploitative depictions of minors are not allowed.
 - Keep public chat appropriate. Avoid excessive profanity, sexual topics, politics, polarizing topics, and personal trauma discussions in public spaces.
 - Do not dox players or share private personal information — real names, addresses, locations, phone numbers, emails, social media accounts, school or workplace information, IP addresses, photos, or any other identifying information — without clear permission.
+- **Do not bypass mutes.** If you are muted, do not use signs, books, item names, private messages, alternate accounts, other players, or any other method to keep communicating around the mute. Tickets may still be used to appeal.
+- **You must be at least 13 years old to be in the Townify Discord.**
 - Do not impersonate staff, other players, or official server messages.
 - Do not misuse the ticket system. Tickets must be used honestly and for their intended purpose. Spam tickets, false reports, harassment, trolling, ban evasion, or repeatedly reopening tickets after staff have given a final answer are not allowed.
 - Do not intentionally make other players uncomfortable. If someone asks you to stop a topic, joke, comment, or behavior directed at them, stop and move on.
